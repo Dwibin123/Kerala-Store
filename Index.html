@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kerala Store | Authentic Kerala Products</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:#173b2a;background:#fffdf8;line-height:1.5}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:#fffdf8dd;backdrop-filter:blur(10px);border-bottom:1px solid #eee;padding:14px 6%}
+.nav{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:24px;font-weight:800;color:#176b3b}.logo span{color:#d49a21}
+nav a{margin-left:24px;font-weight:600;font-size:14px}
+.hero{background:linear-gradient(135deg,#eaf6e9,#fff4d6);padding:80px 6%}
+.hero-inner{max-width:1150px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.badge{display:inline-block;background:#fff;border-radius:30px;padding:8px 14px;font-size:13px;font-weight:700;color:#a46b00;margin-bottom:18px}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;margin-bottom:20px}
+.hero p{font-size:18px;color:#4f6659;max-width:600px;margin-bottom:28px}
+.btn{display:inline-block;background:#176b3b;color:white;padding:13px 20px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+.btn.gold{background:#d49a21;color:#fff}.btn.outline{background:white;color:#176b3b;border:1px solid #176b3b}
+.hero-art{min-height:350px;border-radius:30px;background:radial-gradient(circle at 65% 25%,#fff 0 8%,transparent 9%),linear-gradient(145deg,#176b3b,#54a66b);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"🌴";font-size:150px;transform:rotate(-8deg);opacity:.95}.hero-art:after{content:"🥥  🍌  🌿";position:absolute;bottom:45px;font-size:48px;letter-spacing:8px}
+section{padding:70px 6%}.wrap{max-width:1150px;margin:auto}
+.title{text-align:center;margin-bottom:35px}.title h2{font-size:36px;margin-bottom:8px}.title p{color:#6c796f}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid #eee4d2;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #173b2a0a}
+.photo{height:190px;display:flex;align-items:center;justify-content:center;font-size:80px;background:#f1f7ed}
+.card:nth-child(2) .photo{background:#fff3db}.card:nth-child(3) .photo{background:#f8eddd}
+.card-body{padding:20px}.card h3{font-size:20px;margin-bottom:5px}.card p{color:#69766d;font-size:14px;min-height:44px}
+.price{font-size:20px;font-weight:800;margin:14px 0;color:#176b3b}.card .btn{width:100%;text-align:center}
+.about{background:#eef7ec}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-box{background:white;padding:30px;border-radius:20px}
+.about ul{list-style:none;margin-top:18px}.about li{margin:12px 0}.about li:before{content:"✓";color:#176b3b;font-weight:bold;margin-right:10px}
+.order{background:#176b3b;color:white}.order .title p{color:#dcecdf}
+.order-box{max-width:700px;margin:auto;background:#fff;border-radius:20px;padding:28px;color:#173b2a}
+.form{display:grid;gap:13px}.form input,.form textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:9px;font:inherit}.form textarea{min-height:90px}
+footer{background:#102b1e;color:#dfe9e1;padding:35px 6%;text-align:center}
+footer strong{color:white;font-size:20px}
+.small{font-size:13px;color:#9db0a4;margin-top:8px}
+@media(max-width:800px){nav{display:none}.hero-inner,.about-grid{grid-template-columns:1fr}.products{grid-template-columns:1fr}.hero{padding-top:55px}.hero-art{min-height:260px}section{padding:55px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">Kerala <span>Store</span> 🌴</div>
+    <nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#order">Order</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <span class="badge">Authentic Kerala Goodness</span>
+   <h1>A little taste of Kerala, delivered to you.</h1>
+   <p>Shop authentic Kerala coconut oil and traditional snacks, carefully selected and brought from Kerala.</p>
+   <a class="btn" href="#products">Shop Products</a>
+   <a class="btn outline" style="margin-left:8px" href="#order">Order Now</a>
+  </div>
+  <div class="hero-art" aria-label="Kerala themed illustration"></div>
+ </div>
+</section>
+
+<section id="products">
+ <div class="wrap">
+  <div class="title"><h2>Our Kerala Favourites</h2><p>Fresh, traditional and full of Kerala flavour.</p></div>
+  <div class="products">
+   <article class="card"><div class="photo">🥥</div><div class="card-body"><h3>Kerala Coconut Oil</h3><p>Traditional coconut oil, perfect for cooking and everyday use.</p><div class="price">₹299 · 500 ml</div><a class="btn" href="#order" onclick="pick('Kerala Coconut Oil - 500 ml')">Order Now</a></div></article>
+   <article class="card"><div class="photo">🍌</div><div class="card-body"><h3>Kerala Banana Chips</h3><p>Crispy, golden banana chips with that classic Kerala taste.</p><div class="price">₹299 · 500 g</div><a class="btn" href="#order" onclick="pick('Kerala Banana Chips - 500 g')">Order Now</a></div></article>
+   <article class="card"><div class="photo">🌿</div><div class="card-body"><h3>Tapioca Chips</h3><p>A crunchy Kerala favourite, ideal for snacking or gifting.</p><div class="price">₹299 · 500 g</div><a class="btn" href="#order" onclick="pick('Tapioca Chips - 500 g')">Order Now</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div><div class="title" style="text-align:left;margin-bottom:0"><h2>Why Kerala Store?</h2><p>Simple products. Authentic taste. Kerala at your doorstep.</p></div></div>
+  <div class="about-box"><ul><li>Products sourced from Kerala</li><li>Traditional Kerala favourites</li><li>Easy WhatsApp ordering</li><li>Local delivery options available</li><li>More products coming soon</li></ul></div>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap">
+  <div class="title"><h2>Place Your Order</h2><p>Fill this in and send your order request on WhatsApp.</p></div>
+  <div class="order-box">
+   <div class="form">
+    <input id="name" placeholder="Your name">
+    <input id="phone" placeholder="Phone number">
+    <input id="product" placeholder="Product & quantity">
+    <textarea id="address" placeholder="Delivery address"></textarea>
+    <button class="btn" onclick="sendWhatsApp()">Send Order on WhatsApp</button>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><strong>Kerala Store 🌴</strong><div class="small">Authentic Kerala products • Made with love from Kerala</div></footer>
+
+<script>
+function pick(p){document.getElementById('product').value=p}
+function sendWhatsApp(){
+ const name=document.getElementById('name').value.trim(), phone=document.getElementById('phone').value.trim(), product=document.getElementById('product').value.trim(), address=document.getElementById('address').value.trim();
+ if(!name||!phone||!product||!address){alert('Please fill all the order details.');return}
+ const message=`Hello Kerala Store!%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AOrder: ${encodeURIComponent(product)}%0AAddress: ${encodeURIComponent(address)}`
+ // Replace 919058831562 with your WhatsApp number.
+ window.open(`https://wa.me/919058831562?text=${message}`,'_blank')
+}
+</script>
+</body>
+</html>
